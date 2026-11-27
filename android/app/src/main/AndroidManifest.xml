@@ -1,7 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-<uses-permission android:name="android.permission.INTERNET"/>
-<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
-<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+<uses-permission android:name="android.permission.INTERNET"/> <!--acessar internet -->
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/> <!--localizacao usando GPS -->
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/><!--localizacao baseada no WIFI do celular-->
     <application
         android:label="geo_img"
         android:name="${applicationName}"

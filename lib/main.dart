@@ -40,7 +40,7 @@ class _HomePageState extends State<HomePage> {
       setState(() => _location = 'GPS desativado. Ative a localização.');
       return;
     }
-
+    //permissões
     LocationPermission permission = await Geolocator.checkPermission();
     if (permission == LocationPermission.denied) {
       permission = await Geolocator.requestPermission();
@@ -58,6 +58,7 @@ class _HomePageState extends State<HomePage> {
     });
   }
 
+  //adicionar a imagem
   Future<void> _addImages() async {
     final picked = await _picker.pickMultiImage();
     if (picked.isNotEmpty) setState(() => _images.addAll(picked));
